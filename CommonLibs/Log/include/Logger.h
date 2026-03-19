@@ -7,6 +7,7 @@
 #include <mutex>
 #include <sstream>
 #include <iomanip>
+#include <chrono>
 
 enum class LogLevel
 {
